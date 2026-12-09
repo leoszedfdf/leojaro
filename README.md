@@ -194,23 +194,36 @@ pnpm --filter @workspace/api-server run test
 
 ## 🚢 Deployment
 
-### Deploy to Coaade
-1. Make sure you have PostgreSQL database (paid plan)
-2. Set environment variables in Coaade Deploy settings:
-   - `DISCORD_BOT_TOKEN`
-   - `DATABASE_URL` (auto-added if using Coaade DB)
-   - `PORT` (auto-set by Coaade)
-3. Click **Deploy**
+### ⚠️ Coaade Free Plan
+Server apps require a **paid Coaade plan** to deploy. For free 24/7 hosting, see **FREE_HOSTING_GUIDE.md**.
 
-The bot needs to run 24/7 to maintain Discord connection. Coaade's server deployment keeps it running continuously.
+### 🆓 Free 24/7 Hosting (Recommended)
 
-### Deploy Elsewhere
+**Railway** (Easiest - 5 minutes):
+1. Go to https://railway.app → Login with GitHub
+2. New Project → Deploy from GitHub → Select `leoszedfdf/leojaro`
+3. Add PostgreSQL database (included free)
+4. Add `DISCORD_BOT_TOKEN` in Variables
+5. Done! ✅
+
+**Other Free Options:**
+- **Render** - Free web service + 90-day PostgreSQL
+- **Fly.io** - Free tier with PostgreSQL included
+
+📖 **Full guide:** See `FREE_HOSTING_GUIDE.md` for detailed step-by-step instructions for all platforms.
+
+### Deploy to Coaade (Paid Plan)
+1. Upgrade to Pro/Team/Enterprise plan
+2. Create PostgreSQL database in Database tab
+3. Set `DISCORD_BOT_TOKEN` in environment
+4. Click **Deploy**
+
+The bot needs to run 24/7 to maintain Discord connection.
+
+### Other Hosting
 The bot can run on any Node.js hosting:
-- Railway
-- Render
-- Fly.io
-- Heroku
-- VPS
+- VPS (DigitalOcean, Linode, AWS EC2)
+- PaaS (Heroku, Railway, Render, Fly.io)
 
 Requirements:
 - Node.js 22+

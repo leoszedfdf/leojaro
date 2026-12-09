@@ -51,9 +51,14 @@ pnpm run start
 ```
 
 ### Step 4: Deploy (24/7)
-1. Make sure `.env` is configured
-2. Click **Deploy** button
-3. Bot stays online permanently
+**⚠️ Coaade free plan doesn't support server deployments!**
+
+**FREE HOSTING OPTIONS:**
+- **Railway** (easiest): https://railway.app - $5 free credit/month
+- **Render**: https://render.com - Free tier
+- **Fly.io**: https://fly.io - Free VMs
+
+📖 **See FREE_HOSTING_GUIDE.md for complete step-by-step instructions!**
 
 ## 📚 Documentation Files
 
