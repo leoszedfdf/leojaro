@@ -1,0 +1,191 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║  ⚠️  COAADE FREE PLAN - SERVER DEPLOYMENT NOT AVAILABLE  ⚠️  ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+Your Discord bot is ready, but Coaade's free plan cannot deploy 
+server applications (they require Pro/Team/Enterprise).
+
+BUT DON'T WORRY! 🎉
+
+═══════════════════════════════════════════════════════════════
+
+   🆓 FREE 24/7 HOSTING ALTERNATIVES (NO PAYMENT NEEDED!)
+
+═══════════════════════════════════════════════════════════════
+
+
+╔══════════════════════════════════════════════════════════════╗
+║          ⭐ OPTION 1: RAILWAY (RECOMMENDED) ⭐              ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ $5 free credit per month (renews monthly)
+✅ Enough for Discord bots (~$3-4/month usage)
+✅ PostgreSQL database INCLUDED
+✅ Auto-deploys from GitHub
+✅ Easiest setup (literally 5 minutes!)
+
+🚀 QUICK START:
+1. Go to: https://railway.app
+2. Login with GitHub
+3. New Project → Deploy from GitHub repo
+4. Select: leoszedfdf/leojaro
+5. Add: Database → PostgreSQL (free)
+6. Variables → Add DISCORD_BOT_TOKEN
+7. Done! Bot goes live automatically!
+
+📖 Detailed guide: See FREE_HOSTING_GUIDE.md
+
+
+╔══════════════════════════════════════════════════════════════╗
+║              OPTION 2: RENDER (FOREVER FREE)                 ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ Free web service tier (forever)
+✅ PostgreSQL free for 90 days
+✅ No credit card required
+✅ Auto-deploys from GitHub
+
+Setup: https://render.com
+Guide: See FREE_HOSTING_GUIDE.md
+
+
+╔══════════════════════════════════════════════════════════════╗
+║              OPTION 3: FLY.IO (FREE TIER)                    ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ 3 small VMs free (always-on)
+✅ PostgreSQL included (3GB free)
+✅ CLI-based deployment
+✅ Fast and reliable
+
+Setup: https://fly.io
+Guide: See FREE_HOSTING_GUIDE.md
+
+
+═══════════════════════════════════════════════════════════════
+
+                   📋 WHAT YOU NEED
+
+═══════════════════════════════════════════════════════════════
+
+Before deploying to ANY platform:
+
+1. 🔑 DISCORD BOT TOKEN
+   → Get from: https://discord.com/developers/applications
+   → Enable Gateway Intents (Server Members + Message Content)
+
+2. 🗄️ DATABASE
+   → Railway/Fly.io: Included for free ✅
+   → Render: Free for 90 days
+   → Or use: Supabase/Neon (free forever)
+
+3. ⚙️ YOUR GITHUB REPO
+   → Already done! ✅ (leoszedfdf/leojaro)
+   → All code is pushed and ready
+
+
+═══════════════════════════════════════════════════════════════
+
+           🎯 RECOMMENDED: START WITH RAILWAY
+
+═══════════════════════════════════════════════════════════════
+
+Railway is the EASIEST option:
+• No complex configuration
+• Database included automatically
+• GitHub integration works perfectly
+• $5 free credit is enough for Discord bots
+• Takes only 5 minutes to set up
+
+📖 FULL STEP-BY-STEP GUIDE:
+   Open: FREE_HOSTING_GUIDE.md
+
+
+═══════════════════════════════════════════════════════════════
+
+                 💡 COMPARISON TABLE
+
+═══════════════════════════════════════════════════════════════
+
+Platform  │ Free Tier        │ Database     │ Setup Time
+──────────┼──────────────────┼──────────────┼────────────
+Railway   │ $5 credit/month  │ ✅ Included  │ ⭐⭐⭐⭐⭐
+Render    │ Forever free     │ 90 days free │ ⭐⭐⭐⭐
+Fly.io    │ 3 VMs free       │ ✅ Included  │ ⭐⭐⭐
+
+
+═══════════════════════════════════════════════════════════════
+
+              🔧 IF YOU WANT TO TEST LOCALLY
+
+═══════════════════════════════════════════════════════════════
+
+You can run the bot on your own computer:
+
+1. Clone repo:
+   git clone https://github.com/leoszedfdf/leojaro.git
+   cd leojaro
+
+2. Install pnpm:
+   npm install -g pnpm
+
+3. Configure .env file:
+   - Add DISCORD_BOT_TOKEN
+   - Add DATABASE_URL (Supabase/Neon)
+
+4. Install & Build:
+   pnpm install
+   pnpm run build
+
+5. Run:
+   ./start.sh
+
+⚠️ NOTE: Bot only runs while your computer is on!
+
+
+═══════════════════════════════════════════════════════════════
+
+                   📚 DOCUMENTATION
+
+═══════════════════════════════════════════════════════════════
+
+📄 FREE_HOSTING_GUIDE.md ⭐ START HERE!
+   → Complete guide for Railway, Render, Fly.io
+   → Step-by-step with screenshots
+   → Database setup included
+
+📄 START_HERE.md
+   → Quick overview of the project
+
+📄 README.md
+   → Full feature documentation
+   → All bot commands
+   → Configuration guide
+
+📄 COAADE_SETUP.md
+   → Original Coaade guide (requires paid plan)
+
+
+═══════════════════════════════════════════════════════════════
+
+                  🤝 YOUR BOT IS READY!
+
+═══════════════════════════════════════════════════════════════
+
+The bot code is complete and production-ready.
+All you need is:
+1. Choose a free hosting platform (Railway recommended)
+2. Get your Discord bot token
+3. Deploy (5-10 minutes)
+4. Done! ✅
+
+Your bot will then run 24/7 for FREE! 🎉
+
+
+═══════════════════════════════════════════════════════════════
+
+           NEXT STEP: Open FREE_HOSTING_GUIDE.md
+
+═══════════════════════════════════════════════════════════════
