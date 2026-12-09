@@ -1,0 +1,5 @@
+- [Discord gateway intents](discord-gateway-intents.md) — prefix commands and role-aware member handling require Message Content and Server Members intents enabled in the Developer Portal.
+- [Single Discord bot process](discord-bot-single-process.md) — do not run the development workflow while the published bot uses the same token.
+- [Discord moderation persistence](discord-moderation-persistence.md) — warnings and appeals belong in PostgreSQL because deployment-local files are ephemeral.
+- [Discord interaction acknowledgements](discord-interaction-acknowledgement.md) — defer Discord component interactions before database or network work, then edit the response.
+- [Database schema type outputs](database-schema-type-outputs.md) — rebuild the db project-reference declarations before API typechecks after adding schema exports.

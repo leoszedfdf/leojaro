@@ -1,0 +1,86 @@
+# NOVÁ FUNKCE: STAFF QUOTA SYSTEM
+
+Chci do svého existujícího Discord bota přidat systém kontroly aktivity Staff Teamu.
+
+**DŮLEŽITÉ:** Již mám funkční `/messages` systém pro počítání zpráv a vlastní Staff Warning systém. Oba musí zůstat zachovány. Pouze je propojuj s novou funkcí. Nevytvářej duplicitní systémy.
+
+### 1. QUOTA REQUIREMENTS
+
+Každý člen Staff Teamu musí splnit:
+- 220 smysluplných zpráv.
+- Časový limit 10 dní.
+- Počítání zpráv musí využívat existující `/messages` systém.
+
+### 2. COMMANDS
+
+Přidej dva příkazy:
+
+- `/quota-check`
+- `?checkquota @user`
+
+Oba příkazy musí zobrazit profesionální Discord Embed s těmito informacemi:
+
+- Staff Member: @username
+- Messages Sent: X/220
+- Required Messages: 220
+- Quota Period: 10 Days
+- Period Start / End Date
+- Status: SPLNIL QUOTA nebo NESPLNIL QUOTA.
+
+Zelený status při splnění a červený při nesplnění.
+
+Oba příkazy mohou používat pouze autorizovaní členové Managementu.
+
+### 3. AUTOMATIC QUOTA RESET
+
+Každý člen má vlastní desetidenní quota období.
+
+Po každých 10 dnech se předchozí období uzavře a začne nové od 0/220 zpráv.
+
+Příklad:
+- Den 1–10: 230 zpráv = SPLNIL QUOTA.
+- Den 11: Nové období = 0/220.
+- Kontrola v den 11 = NESPLNIL QUOTA.
+
+Systém musí správně fungovat i při opožděné kontrole a po restartu bota. Zprávy ze starého období se nikdy nesmí přenášet do nového.
+
+### 4. AUTOMATIC MANAGEMENT NOTIFICATIONS
+
+Do tohoto Discord kanálu:
+
+`1574074503435128852`
+
+chci automaticky posílat upozornění Managementu, kdy je potřeba zkontrolovat quotu všech členů Staff Teamu.
+
+- První oznámení odešli ihned po implementaci.
+- Další upozornění posílej každých 10 dní.
+- První desetidenní období začíná dnešním dnem.
+- Oznámení musí obsahovat datum kontroly a požadavek 220 zpráv / 10 dní.
+- Zachovej plán i po restartu bota.
+
+### 5. STAFF WARNING BUTTON
+
+Pokud uživatel NESPLNÍ QUOTA, zobraz v příslušném oznámení Managementu tlačítko:
+
+**STAFF WARNING GIVE**
+
+Po kliknutí:
+- Použij můj již existující Staff Warning systém.
+- Uděl oficiální Staff Warning vybranému uživateli za nesplnění quota.
+- Ulož warning do existující evidence.
+- Automaticky informuj uživatele přes DM o uděleném warningu.
+- Potvrď Managementu úspěšné udělení warningu.
+
+Tlačítko musí být dostupné pouze Managementu, nesmí jít použít opakovaně pro stejnou kontrolu a nesmí se zobrazovat u uživatelů, kteří quota splnili.
+
+### 6. IMPORTANT IMPLEMENTATION INSTRUCTIONS
+
+Nejdříve zkontroluj současné `/messages`, Staff Warning systém, databázi a oprávnění Managementu.
+
+Všechny nové funkce integruj přímo do existujícího projektu.
+
+**NEPŘEPISUJ EXISTUJÍCÍ SYSTÉMY. NEVYTVÁŘEJ DUPLICITNÍ FUNKCE. NEMAŽ ŽÁDNÉ SOUČASNÉ FUNKCE.**
+
+Proveď pouze nezbytné změny, zachovej současnou architekturu a minimalizuj spotřebu Replit AI kreditů.
+
+Nakonec ověř, že oba příkazy, automatický reset, upozornění a Staff Warning fungují správně.
