@@ -29,6 +29,10 @@ async function buildAll() {
     // - use path traversal to read files (e.g. @google-cloud/secret-manager loads sibling .proto files)
     external: [
       "*.node",
+      // Bundling zod v4 hoists its class definitions behind lazy init wrappers,
+      // which leaves `z.string()` throwing "Class2 is not a constructor" at
+      // startup. Keep it external so Node resolves the published ESM build.
+      "zod",
       "sharp",
       "better-sqlite3",
       "sqlite3",
