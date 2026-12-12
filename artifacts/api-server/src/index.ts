@@ -1,5 +1,4 @@
 import app from "./app";
-import { startDiscordBot } from "./discord-bot";
 import { logger } from "./lib/logger";
 
 const rawPort = process.env["PORT"];
@@ -25,4 +24,21 @@ app.listen(port, (err) => {
   logger.info({ port }, "Server listening");
 });
 
-void startDiscordBot();
+/**
+ * The bot module opens the PostgreSQL pool at import time, so it is loaded
+ * lazily: a missing DATABASE_URL or DISCORD_BOT_TOKEN must not take the HTTP
+ * server (and its health check) down with it.
+ */
+async function startDiscordBotSafely(): Promise<void> {
+  try {
+    const { startDiscordBot } = await import("./discord-bot");
+    await startDiscordBot();
+  } catch (error) {
+    logger.error(
+      { err: error },
+      "Discord bot could not start; the API server keeps running. Check DATABASE_URL and DISCORD_BOT_TOKEN.",
+    );
+  }
+}
+
+void startDiscordBotSafely();
