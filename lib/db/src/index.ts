@@ -29,7 +29,15 @@ export const pool = new Pool({
   connectionString,
   // Managed providers (Render, Railway, Neon) require TLS for remote connections.
   ssl: shouldUseSsl(connectionString) ? { rejectUnauthorized: false } : undefined,
+  keepAlive: true,
 });
+
+// Idle database connections can be closed by the provider. Without this handler
+// the pool emits an unhandled "error" event and the whole process exits.
+pool.on("error", (error) => {
+  console.error("PostgreSQL pool error (connection dropped, pool will reconnect):", error.message);
+});
+
 export const db = drizzle(pool, { schema });
 
 export * from "./schema";
