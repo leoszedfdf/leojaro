@@ -2012,7 +2012,7 @@ async function logModerationAction(
   channelId: string,
   title: string,
   fields: Array<{ name: string; value: string; inline?: boolean }>,
-  color = WINTER_COLORS.cranberry,
+  color: number = WINTER_COLORS.cranberry,
 ): Promise<void> {
   try {
     const channel = guild.channels.cache.get(channelId) ?? (await guild.channels.fetch(channelId));
