@@ -1,14 +1,14 @@
+import fs from "node:fs";
 import app from "./app";
 import { startDiscordBot } from "./discord-bot";
 import { logger } from "./lib/logger";
 
-const rawPort = process.env["PORT"];
-
-if (!rawPort) {
-  throw new Error(
-    "PORT environment variable is required but was not provided.",
-  );
+// Simple hosts (for example Daki) keep secrets in a .env file next to the bot.
+if (fs.existsSync(".env")) {
+  process.loadEnvFile(".env");
 }
+
+const rawPort = process.env["PORT"] ?? "3000";
 
 const port = Number(rawPort);
 
